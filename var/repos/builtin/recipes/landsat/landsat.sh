@@ -1,7 +1,7 @@
 #!/bin/bash
 # Geospatial Data Processing Workflow
 # Copyright (C) 2022-2023, University of Saskatchewan
-# Copyright (C) 2023, University of Calgary
+# Copyright (C) 2023-2026, University of Calgary
 #
 # This file is part of Geospatial Data Processing Workflow
 #

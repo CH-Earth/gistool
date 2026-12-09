@@ -1,7 +1,7 @@
 #!/bin/bash
 # Geospatial Data Processing Workflow
 # Copyright (C) 2022, University of Saskatchewan
-# Copyright (C) 2023-2025, University of Calgary
+# Copyright (C) 2023-2026, University of Calgary
 # Copyright (C) 2022-2025, gistool developers
 #
 # This file is part of Geospatial Data Processing Workflow
@@ -623,6 +623,12 @@ case "${geotiff,,}" in
   # National Hydrology Model (NHM) static layers dataset
   "nhm" | "tgf" | "gf" )
     call_processing_func "$recipePath/nhm/nhm.sh"
+    ;;
+
+  # Copernicus GLO-30 Digital Surface Model dataset
+  "copernicus-glo30" | "copernicus_glo30" | "copernicus-glo-30" | \
+  "copernicus_glo_30" | "copernicus" )
+    call_processing_func "$recipePath/copernicus_glo30/copernicus_glo30.sh"
     ;;
 
   "generic-tif" | "generic_tif" | "tif" | "tiff" )

@@ -1,4 +1,4 @@
-.. Copyright 2022-2025 University of Calgary, University of Saskatchewan
+.. Copyright 2023-2026 University of Calgary, University of Saskatchewan
    and other gistool developers.
 
    SPDX-License-Identifier: (GPL-3.0-or-later)
@@ -64,6 +64,11 @@ The following table lists available datasets, their DOI, and provides links to s
      - Any
      - Any
      - Multiple
+   * - 9
+     - Copernicus GLO-30 DEM
+     - Not Applicable (N/A)
+     - 4326
+     - 10.5270/ESA-c5d3d65
 
 
 ---------------------
@@ -81,4 +86,5 @@ Detailed Descriptions
    scripts/soil_class.rst
    scripts/soil_grids.rst
    scripts/generic-tif.rst
+   scripts/copernicus_glo30.rst
 

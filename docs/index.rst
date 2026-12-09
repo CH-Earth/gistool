@@ -1,4 +1,4 @@
-.. Copyright 2022-2025 University of Calgary, University of Saskatchewan
+.. Copyright 2023-2026 University of Calgary, University of Saskatchewan
    and other gistool Developers.
 
    SPDX-License-Identifier: (GPL-3.0-or-later)

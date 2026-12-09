@@ -7,7 +7,7 @@
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'gistool'
-copyright = '2022-2025, University of Calgary'
+copyright = '2023-2026, University of Calgary'
 author = 'Kasra Keshavarz'
 release = '0.7.0-dev'
 

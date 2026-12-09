@@ -5,7 +5,7 @@ The relevant documentation is located on [Readthedocs](https://gistool.readthedo
 Geospatial Data Processing Workflow - gistool <br>
 Copyright (C) 2022-2023, University of Saskatchewan<br>
 Copyright (C) 2023-2026, University of Calgary<br>
-Copyright (C) 2022-2024, datatool developers
+Copyright (C) 2022-2026, datatool developers
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by

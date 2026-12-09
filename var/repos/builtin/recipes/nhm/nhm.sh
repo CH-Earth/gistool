@@ -1,6 +1,6 @@
 #!/bin/bash
 # GIS Data Processing Workflow
-# Copyright (C) 2023-2024, University of Calgary
+# Copyright (C) 2023-2026, University of Calgary
 # Copyright (C) 2022-2024, University of Saskatchewan
 #
 # This file is part of GIS Data Processing Workflow
